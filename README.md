@@ -1,0 +1,3 @@
+En esta práctica lo que hicimos, fue crear mi primera aplicación web sencilla usando Python y la librería Streamlit. Primero preparamos el entorno de trabajo: creamos una carpeta para el proyecto, configuramos un entorno virtual e instalamos el Streamlit para que todo quedara bien organizado y separado de otros proyectos.
+
+Después, dentro de ese proyecto, hicimos una pequeña aplicación que muestra un título y un texto en una página web, con la idea de entender cómo el código en Python se convierte en una interfaz que se ve en el navegador. Luego ejecute en la aplicación de mi lapto, compre que funcionara correctamente y tome capturas como evidencia.
